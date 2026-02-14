@@ -1,0 +1,10 @@
+{
+  "name": "prompt-vault",
+  "version": "0.1.0",
+  "bin": { "pv": "src/cli.js" },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "commander": "^12.0.0"
+  },
+  "license": "MIT"
+}
